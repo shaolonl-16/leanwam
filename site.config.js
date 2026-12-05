@@ -13,5 +13,10 @@ window.LEANWAM_CONFIG = {
     yinpei: "https://yinpeidai.github.io/",
   },
   // Paste the final BibTeX between the backticks. Preserve LaTeX backslashes.
-  bibtex: String.raw``,
+  bibtex: String.raw`@article{li2026leanwam,
+    title={LeanWAM: Learning Latent World Action Models from Frozen Video Models},
+    author={Li, Shaolong and Fu, Hongze and Chai, Joyce and Dai, Yinpei},
+    journal={arXiv preprint arXiv:2611.31740},
+    year={2026}
+  }`,
 };
